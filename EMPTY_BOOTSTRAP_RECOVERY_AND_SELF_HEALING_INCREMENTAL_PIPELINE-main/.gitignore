@@ -1,0 +1,22 @@
+self_healing_pipeline/
+│
+├── .venv/
+├── venv/
+├── checkpoints/          (empty)
+├── data/
+│   ├── delta_table/      (27 verified records)
+│   └── delta_test/
+├── output/               (empty)
+├── src/
+│   ├── bootstrap.py
+│   ├── incremental.py
+│   ├── main.py
+│   ├── monitoring.py
+│   ├── pipeline.py
+│   ├── recovery.py
+│   └── test_pipeline.py
+├── src_backup/
+├── delta_test.py
+├── spark_test.py
+└── verify_delta.py
+.streamlit/secrets.toml
